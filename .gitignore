@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (downloaded automatically, do not commit)
+data/
+
+# Generated results (keep the folder, ignore run outputs except the plot)
+results/*
+!results/.gitkeep
+!results/optimizer_comparison.png
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets
+.env
